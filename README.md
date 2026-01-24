@@ -78,7 +78,7 @@ This enables identification of:
 
 ## 📸 Dashboard Preview
 
-_Add your screenshot file to the repo and update the image name if needed._
+<img src="pg1.jpg">
 
 ```md
 ![Sales Dashboard](dashboard_image.png)
