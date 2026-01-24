@@ -81,7 +81,6 @@ This enables identification of:
 <img src="pg1.jpg">
 
 ```md
-![Sales Dashboard](dashboard_image.png)
 📊 Key Insights Generated
 Identified top revenue-generating products
 
